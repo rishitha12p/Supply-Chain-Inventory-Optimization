@@ -1,32 +1,92 @@
 # Supply Chain & Inventory Optimization
 
-**Repository:** `supply-chain-inventory-optimization-system`
+## Project Overview
+Supply Chain & Inventory Optimization is a data analytics project focused on understanding inventory performance, stock availability, product demand, and operational efficiency.
 
-## Business objective
-ABC inventory classification, demand variability, reorder points, safety stock and supplier scorecards.
+The goal is to help businesses make informed inventory decisions and reduce potential stock-related problems.
 
-## Run locally
+## Business Problem
+Businesses may experience:
+- Excess inventory and storage costs.
+- Stockouts and lost sales.
+- Inefficient inventory planning.
+- Unbalanced product demand.
+- Delays in supply chain operations.
+
+This project explores inventory data to identify potential operational improvements.
+
+## Objectives
+- Analyze inventory levels.
+- Identify low-stock products.
+- Calculate inventory-related KPIs.
+- Understand product demand patterns.
+- Identify potential overstock and stockout risks.
+- Provide inventory optimization recommendations.
+
+## Technology Stack
+- Python
+- Pandas
+- NumPy
+- SQL
+- PostgreSQL concepts
+- Matplotlib
+- Excel
+- Power BI (future dashboard)
+
+## Key Analysis
+1. Inventory Level Analysis
+2. Stock Availability Analysis
+3. Product Demand Analysis
+4. Inventory Turnover Analysis
+5. Low-Stock Identification
+6. Supply Chain KPI Analysis
+
+## Project Structure
+```text
+03_supply_chain_inventory/
+│
+├── python/
+│   └── run_analysis.py
+├── sql/
+├── business_documentation/
+├── outputs/
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## How to Run
+
 ```bash
-python -m venv .venv
-# Windows PowerShell:
-.venv\Scripts\Activate.ps1
+git clone https://github.com/rishitha12p/supply-chain-inventory-optimization.git
+
+cd supply-chain-inventory-optimization
+
 pip install -r requirements.txt
+
 python python/run_analysis.py
 ```
 
-The starter generates reproducible **synthetic demonstration data** and analysis outputs under `outputs/`. Replace it with a properly licensed real dataset before presenting findings as real-world evidence. Synthetic results are not evidence of actual business performance.
+## Business KPIs
+- Inventory Turnover
+- Stock Availability
+- Low-Stock Product Count
+- Inventory Value
+- Demand Trends
 
-## Repository contents
-- `python/run_analysis.py` — end-to-end analysis starter.
-- `sql/schema.sql` — PostgreSQL table design.
-- `sql/analysis.sql` — example analytical queries.
-- `business_documentation/` — business and requirements templates.
-- `outputs/` — generated CSV reports after running the script.
+## Business Value
+Inventory analytics helps businesses improve stock planning, reduce unnecessary inventory costs, and maintain better product availability.
 
-## Portfolio completion checklist
-- [ ] Replace synthetic data with a documented, licensed dataset.
-- [ ] Add data-quality tests and validation rules.
-- [ ] Explain assumptions, definitions and limitations.
-- [ ] Build a Power BI dashboard and include screenshots.
-- [ ] Add findings supported by calculated results.
-- [ ] Add a short demo video and clear setup instructions.
+## Dataset Note
+This starter project uses synthetic demonstration data. Results are intended for learning and portfolio demonstration.
+
+## Future Enhancements
+- Build an inventory monitoring dashboard.
+- Add demand forecasting.
+- Implement reorder point calculations.
+- Connect to PostgreSQL.
+- Develop automated low-stock alerts.
+
+---
+**Author:** Rishitha  
+**Domain:** Data Analytics | Supply Chain Analytics | Operations
